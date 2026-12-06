@@ -32,7 +32,7 @@ An end-to-end sales analytics project built using SQL Server and Power BI. It co
 
 Built a banking data warehouse using a Bronze, Silver, and Gold architecture. The project focuses on data validation, cleaning, transformation, and star schema modeling, preparing structured data for reporting and fraud analysis.
 
-[View Project](PROJECT_2_URL)
+[View Project](https://github.com/kareemitis/data-analytics-portfolio/tree/main/RetailBank-DWH)
 
 **3. Banking Analytics Dashboard | Power BI & DAX**
 
