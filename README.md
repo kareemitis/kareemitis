@@ -26,7 +26,7 @@ I mainly work with SQL, Power BI, Excel, and Python, and I enjoy applying these 
 
 An end-to-end sales analytics project built using SQL Server and Power BI. It covers data validation, ETL processes, and the development of a Gold-layer dimensional model to analyze sales, customers, products, and delivery performance.
 
-[View Project](PROJECT_1_URL)
+[View Project]([PROJECT_1_URL](https://github.com/kareemitis/data-analytics-portfolio/tree/main/Retail-Supply-Chain))
 
 **2. Retail Banking Data Warehouse | SQL Server & ETL**
 
