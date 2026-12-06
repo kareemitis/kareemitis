@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Kareem Ahmed 👋
 
-<!--
-**kareemitis/kareemitis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Data Analyst | Economics Background
 
-Here are some ideas to get you started:
+I’m interested in using data to understand business performance and support better decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+With an academic background in Economics, I’ve been building hands-on experience through practical projects involving data cleaning, SQL analysis, data warehousing, data modeling, and interactive dashboards.
+
+I mainly work with SQL, Power BI, Excel, and Python, and I enjoy applying these tools to solve business problems and explore data from different perspectives.
+
+---
+
+### 🛠️ Tools & Technologies
+
+- **Databases:** SQL Server (T-SQL)
+- **Data Analysis:** Excel, Python (Pandas, NumPy)
+- **Business Intelligence:** Power BI, DAX
+- **Data Preparation:** Power Query, ETL
+- **Data Modeling:** Star Schema, Fact & Dimension Tables
+
+---
+
+### 📊 Featured Projects
+
+**1. Supply Chain Sales Analytics | SQL Server & Power BI**
+
+An end-to-end sales analytics project built using SQL Server and Power BI. It covers data validation, ETL processes, and the development of a Gold-layer dimensional model to analyze sales, customers, products, and delivery performance.
+
+[View Project](PROJECT_1_URL)
+
+**2. Retail Banking Data Warehouse | SQL Server & ETL**
+
+Built a banking data warehouse using a Bronze, Silver, and Gold architecture. The project focuses on data validation, cleaning, transformation, and star schema modeling, preparing structured data for reporting and fraud analysis.
+
+[View Project](PROJECT_2_URL)
+
+**3. Banking Analytics Dashboard | Power BI & DAX**
+
+Developed an interactive Power BI dashboard to explore banking operations and performance. It uses DAX measures and data modeling to analyze customers, transactions, loans, and support operations through dedicated report pages.
+
+[View Project](PROJECT_3_URL)
+
+---
+
+### 📫 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/kareemitis/)
+- [GitHub](https://github.com/kareemitis)
+- [Portfolio Website](https://kareemitis.github.io/)
