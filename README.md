@@ -38,7 +38,7 @@ Built a banking data warehouse using a Bronze, Silver, and Gold architecture. Th
 
 Developed an interactive Power BI dashboard to explore banking operations and performance. It uses DAX measures and data modeling to analyze customers, transactions, loans, and support operations through dedicated report pages.
 
-[View Project](PROJECT_3_URL)
+[View Project](https://github.com/kareemitis/data-analytics-portfolio/tree/main/Banking-Dashboard)
 
 ---
 
