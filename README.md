@@ -46,4 +46,4 @@ Developed an interactive Power BI dashboard to explore banking operations and pe
 
 - [LinkedIn](https://www.linkedin.com/in/kareemitis/)
 - [GitHub](https://github.com/kareemitis)
-- [Portfolio Website](https://kareemitis.github.io/)
+- [Portfolio Website](https://kareemitis.github.io/KareemAhmed.github.io/)
